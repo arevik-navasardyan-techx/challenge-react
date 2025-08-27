@@ -1,0 +1,9 @@
+:root {
+  --btn-color: #1976d2;
+  --btn-hover: #1565c0;
+  --btn-disabled: #aaa;
+  --canvas-border: #777;
+  --canvas-bg: #fafafa;
+  --white: white;
+  --title-color: #333;
+}

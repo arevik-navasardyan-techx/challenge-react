@@ -1,0 +1,23 @@
+.controls {
+  margin-bottom: 10px;
+}
+
+.btn {
+  padding: 6px 12px;
+  margin: 0 5px;
+  border: none;
+  border-radius: 4px;
+  background-color: var(--btn-color);
+  color: var(--white);
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn:hover:not(:disabled) {
+  background-color: var(--btn-hover);
+}
+
+.btn:disabled {
+  background-color: var(--btn-disabled);
+  cursor: not-allowed;
+}
