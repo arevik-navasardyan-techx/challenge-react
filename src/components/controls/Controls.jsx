@@ -9,14 +9,14 @@ export default function Controls({ state, dispatch }) {
         onClick={() => dispatch({ type: UNDO })}
         disabled={state.history.length <= 1}
       >
-        Undo
+        Undo ({state.history.length - 1})
       </button>
       <button
         className="btn"
         onClick={() => dispatch({ type: REDO })}
         disabled={state.future.length === 0}
       >
-        Redo
+        Redo ({state.future.length})
       </button>
     </div>
   );
