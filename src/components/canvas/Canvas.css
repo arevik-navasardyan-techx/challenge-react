@@ -1,0 +1,9 @@
+.canvas {
+  background-color: var(----canvas-bg);
+  border: 2px solid var(--canvas-border);
+  cursor: crosshair;
+  height: 400px;
+  margin: 20px auto;
+  position: relative;
+  width: 600px;
+}

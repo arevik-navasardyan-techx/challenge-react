@@ -9,9 +9,9 @@ export default function App() {
   const currentPoints = state.history[state.history.length - 1];
 
   const handleCanvasClick = (e) => {
-    const element = e.target.getBoundingClientRect();
-    const x = e.clientX - element.left;
-    const y = e.clientY - element.top;
+    const rect = e.target.getBoundingClientRect();
+    const x = e.clientX - rect.left;
+    const y = e.clientY - rect.top;
     const color = `hsl(${Math.random() * 360}, 100%, 50%)`;
 
     dispatch({ type: ADD_POINT, payload: { x, y, color } });
@@ -19,7 +19,7 @@ export default function App() {
 
   return (
     <div className="app">
-      <h1 className="title">Simple Drawing App</h1>
+      <h1 className="title">Drawing App with Undo/Redo</h1>
       <p>
         Click anywhere on the canvas below to add points. Use the undo/redo
         buttons to navigate through your drawing history.
